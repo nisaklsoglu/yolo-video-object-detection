@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pt
+venv/
+.DS_Store
+
+data/input_videos/
+data/output_videos/
+
+*.jpg
+*.png
+*.mp4
